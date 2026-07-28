@@ -41,6 +41,7 @@ set(SRCS
   src/qgs3dcreateprimitivecylinderdialog.cpp
   src/qgs3dcreateprimitivespheredialog.cpp
   src/qgs3dcreateprimitivetorusdialog.cpp
+  src/qgs3deditingtoolbar.cpp
   src/qgs3dmaptoolcreateprimitive.cpp
   src/qgs3dprimitiveeditingtoolbar.cpp
 )
